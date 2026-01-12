@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Montserrat:wght@500&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat";
+}
+
+body {
+  background-color: #f3eae3;
+}
+
+.main-div {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h3 {
+  font-size: 15px;
+  letter-spacing: 5px;
+  color: #909298;
+}
+
+h2 {
+  font-family: "Fraunces", serif;
+  font-size: 28px;
+}
+
+p {
+  font-size: 13px;
+}
+
+#price {
+  color: #3d8168;
+}
+
+.price-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+s {
+  color: #909298;
+}
+
+.image-div {
+  max-width: 300px;
+  height: 450px;
+  border-radius: 5px;
+}
+
+.text-div {
+  max-width: 300px;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 40px;
+  background-color: white;
+  border-radius: 0 5px 5px 0;
+}
+
+.item-description {
+  line-height: 20px;
+}
+
+img {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 5px 0 0 5px;
+}
+
+a {
+  padding: 13px;
+  border-radius: 5px;
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  background-color: #3d8168;
+}
+
+a:hover {
+  background-color: #1c4738;
+}
